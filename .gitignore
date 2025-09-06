@@ -1,0 +1,20 @@
+cat > .gitignore <<'EOF'
+# build / artefatos
+*.o
+*.a
+*.so
+*.swp
+*.swo
+*.dSYM/
+core
+core.*
+logs/
+
+# ignorar binários gerados (ex.: t01_overrun), mas manter fontes .c
+t[0-9][0-9]*
+!*.c
+
+# IDEs
+.vscode/
+.idea/
+EOF
